@@ -1,0 +1,2 @@
+Silkscreen (c) Jason Kottke, VT323 (c) Peter Hull, IBM Plex Mono (c) IBM Corp.
+All licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org

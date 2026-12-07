@@ -1,0 +1,9 @@
+/* The site's three fonts, hosted here rather than at Google so no visitor's address is
+   sent anywhere else. All three are SIL Open Font License: Silkscreen (Jason Kottke),
+   VT323 (Peter Hull), IBM Plex Mono (IBM). Latin only. font-display: block holds the text
+   back for the moment it takes to load rather than drawing it in a fallback face first -
+   the swap is what made every page load look unstyled for a frame. */
+@font-face { font-family: "Silkscreen"; font-weight: 400; font-style: normal; font-display: block; src: url("/fonts/silkscreen-400.woff2") format("woff2"); }
+@font-face { font-family: "VT323"; font-weight: 400; font-style: normal; font-display: block; src: url("/fonts/vt323-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-style: normal; font-display: block; src: url("/fonts/plex-mono-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 600; font-style: normal; font-display: block; src: url("/fonts/plex-mono-600.woff2") format("woff2"); }
